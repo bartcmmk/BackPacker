@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+
+
+# your own measurements: keep the folder, ignore its contents
+files/*
+!files/.gitkeep
